@@ -1,0 +1,838 @@
+﻿onset	duration	trial_type	value	sample
+48.536	0.0	fixation pre 1	81	12134
+52.328	0.0	localizer House onset	2	13082
+55.128	0.0	localizer Shoe onset	4	13782
+59.184	0.0	localizer Chair distractor onset	105	14796
+59.8	0.0	localizer sound coin	31	14950
+62.256	0.0	localizer Face onset	1	15564
+66.376	0.0	localizer Shoe distractor onset	104	16594
+66.96	0.0	localizer sound coin	31	16740
+69.32	0.0	localizer House onset	2	17330
+73.056	0.0	localizer House onset	2	18264
+75.708	0.0	localizer Face onset	1	18927
+79.212	0.0	localizer Cat onset	3	19803
+79.692	0.0	localizer sound error	30	19923
+82.448	0.0	localizer Chair onset	5	20612
+85.088	0.0	localizer Shoe onset	4	21272
+87.824	0.0	localizer Face onset	1	21956
+91.312	0.0	localizer Face onset	1	22828
+94.768	0.0	localizer House onset	2	23692
+98.304	0.0	localizer Cat onset	3	24576
+101.124	0.0	localizer Cat distractor onset	103	25281
+101.672	0.0	localizer sound coin	31	25418
+103.792	0.0	localizer Shoe onset	4	25948
+107.448	0.0	localizer Shoe onset	4	26862
+110.352	0.0	localizer Cat onset	3	27588
+112.592	0.0	localizer Face distractor onset	101	28148
+113.184	0.0	localizer sound coin	31	28296
+115.424	0.0	localizer Chair onset	5	28856
+117.912	0.0	localizer Cat onset	3	29478
+121.684	0.0	localizer House distractor onset	102	30421
+122.232	0.0	localizer sound coin	31	30558
+124.472	0.0	localizer Chair onset	5	31118
+128.312	0.0	localizer Chair onset	5	32078
+130.928	0.0	fixation pre 2	82	32732
+134.432	0.0	cue Chair	15	33608
+137.784	0.0	sequence Shoe onset	24	34446
+138.02	0.0	sequence House onset	22	34505
+138.252	0.0	sequence Chair onset	25	34563
+138.488	0.0	sequence Face onset	21	34622
+138.72	0.0	sequence Cat onset	23	34680
+138.952	0.0	Sequence Buffer start	61	34738
+147.02	0.0	Sequence Buffer stop	62	36755
+147.8	0.0	sequencesound coin	71	36950
+148.3	0.0	cue Chair	15	37075
+151.616	0.0	sequence Shoe onset	24	37904
+151.752	0.0	sequence Face onset	21	37938
+151.888	0.0	sequence Cat onset	23	37972
+152.02	0.0	sequence Chair onset	25	38005
+152.152	0.0	sequence House onset	22	38038
+152.288	0.0	Sequence Buffer start	61	38072
+160.808	0.0	Sequence Buffer stop	62	40202
+161.552	0.0	sequencesound coin	71	40388
+162.056	0.0	cue Shoe	14	40514
+165.368	0.0	sequence Chair onset	25	41342
+165.988	0.0	sequence House onset	22	41497
+166.608	0.0	sequence Cat onset	23	41652
+167.224	0.0	sequence Face onset	21	41806
+167.84	0.0	sequence Shoe onset	24	41960
+168.46	0.0	Sequence Buffer start	61	42115
+174.62	0.0	Sequence Buffer stop	62	43655
+175.452	0.0	sequencesound coin	71	43863
+175.952	0.0	cue Shoe	14	43988
+179.268	0.0	sequence Face onset	21	44817
+179.408	0.0	sequence Chair onset	25	44852
+179.54	0.0	sequence House onset	22	44885
+179.672	0.0	sequence Cat onset	23	44918
+179.808	0.0	sequence Shoe onset	24	44952
+179.94	0.0	Sequence Buffer start	61	44985
+188.484	0.0	Sequence Buffer stop	62	47121
+189.352	0.0	sequencesound coin	71	47338
+189.856	0.0	cue Face	11	47464
+193.168	0.0	sequence Shoe onset	24	48292
+193.392	0.0	sequence House onset	22	48348
+193.624	0.0	sequence Chair onset	25	48406
+193.86	0.0	sequence Cat onset	23	48465
+194.092	0.0	sequence Face onset	21	48523
+194.328	0.0	Sequence Buffer start	61	48582
+202.4	0.0	Sequence Buffer stop	62	50600
+203.156	0.0	sequencesound coin	71	50789
+203.656	0.0	cue Chair	15	50914
+206.972	0.0	sequence House onset	22	51743
+207.144	0.0	sequence Cat onset	23	51786
+207.312	0.0	sequence Shoe onset	24	51828
+207.476	0.0	sequence Face onset	21	51869
+207.644	0.0	sequence Chair onset	25	51911
+207.812	0.0	Sequence Buffer start	61	51953
+216.188	0.0	Sequence Buffer stop	62	54047
+217.192	0.0	sequencesound coin	71	54298
+217.692	0.0	cue Chair	15	54423
+221.008	0.0	sequence House onset	22	55252
+221.628	0.0	sequence Chair onset	25	55407
+222.248	0.0	sequence Cat onset	23	55562
+222.864	0.0	sequence Face onset	21	55716
+223.48	0.0	sequence Shoe onset	24	55870
+224.1	0.0	Sequence Buffer start	61	56025
+230.232	0.0	Sequence Buffer stop	62	57558
+231.108	0.0	sequencesound coin	71	57777
+231.608	0.0	cue Chair	15	57902
+234.924	0.0	sequence House onset	22	58731
+235.08	0.0	sequence Face onset	21	58770
+235.248	0.0	sequence Cat onset	23	58812
+235.416	0.0	sequence Chair onset	25	58854
+235.58	0.0	sequence Shoe onset	24	58895
+235.748	0.0	Sequence Buffer start	61	58937
+244.124	0.0	Sequence Buffer stop	62	61031
+244.828	0.0	sequencesound coin	71	61207
+245.328	0.0	fixation pre 1	81	61332
+249.136	0.0	localizer Shoe onset	4	62284
+252.24	0.0	localizer House onset	2	63060
+255.244	0.0	localizer Chair onset	5	63811
+259.416	0.0	localizer House distractor onset	102	64854
+260.912	0.0	localizer sound error	30	65228
+263.152	0.0	localizer Cat onset	3	65788
+266.812	0.0	localizer Cat onset	3	66703
+270.164	0.0	localizer House onset	2	67541
+273.72	0.0	localizer Face onset	1	68430
+276.888	0.0	localizer House onset	2	69222
+280.228	0.0	localizer House onset	2	70057
+282.964	0.0	localizer Shoe onset	4	70741
+286.504	0.0	localizer Face distractor onset	101	71626
+287.068	0.0	localizer sound coin	31	71767
+289.972	0.0	localizer Chair onset	5	72493
+293.128	0.0	localizer Cat onset	3	73282
+296.296	0.0	localizer Face onset	1	74074
+296.812	0.0	localizer sound error	30	74203
+299.2	0.0	localizer Face onset	1	74800
+301.988	0.0	localizer Shoe distractor onset	104	75497
+302.688	0.0	localizer sound coin	31	75672
+305.36	0.0	localizer Cat onset	3	76340
+308.048	0.0	localizer Chair distractor onset	105	77012
+308.66	0.0	localizer sound coin	31	77165
+310.516	0.0	localizer Chair onset	5	77629
+314.776	0.0	localizer Face onset	1	78694
+317.776	0.0	localizer Cat distractor onset	103	79444
+318.408	0.0	localizer sound coin	31	79602
+320.564	0.0	localizer Shoe onset	4	80141
+323.9	0.0	localizer Shoe onset	4	80975
+327.172	0.0	localizer Chair onset	5	81793
+329.64	0.0	fixation pre 2	82	82410
+333.144	0.0	cue Cat	13	83286
+336.456	0.0	sequence House onset	22	84114
+336.616	0.0	sequence Face onset	21	84154
+336.78	0.0	sequence Cat onset	23	84195
+336.948	0.0	sequence Chair onset	25	84237
+337.112	0.0	sequence Shoe onset	24	84278
+337.28	0.0	Sequence Buffer start	61	84320
+345.652	0.0	Sequence Buffer stop	62	86413
+346.428	0.0	sequencesound coin	71	86607
+346.932	0.0	cue Shoe	14	86733
+350.244	0.0	sequence Face onset	21	87561
+350.384	0.0	sequence Chair onset	25	87596
+350.516	0.0	sequence House onset	22	87629
+350.648	0.0	sequence Cat onset	23	87662
+350.784	0.0	sequence Shoe onset	24	87696
+350.916	0.0	Sequence Buffer start	61	87729
+359.44	0.0	Sequence Buffer stop	62	89860
+360.264	0.0	sequencesound coin	71	90066
+360.764	0.0	cue Face	11	90191
+364.08	0.0	sequence Chair onset	25	91020
+364.7	0.0	sequence House onset	22	91175
+365.32	0.0	sequence Cat onset	23	91330
+365.936	0.0	sequence Face onset	21	91484
+366.552	0.0	sequence Shoe onset	24	91638
+367.172	0.0	Sequence Buffer start	61	91793
+373.328	0.0	Sequence Buffer stop	62	93332
+374.232	0.0	sequencesound coin	71	93558
+374.732	0.0	cue Face	11	93683
+378.048	0.0	sequence Shoe onset	24	94512
+378.268	0.0	sequence House onset	22	94567
+378.504	0.0	sequence Chair onset	25	94626
+378.736	0.0	sequence Face onset	21	94684
+378.968	0.0	sequence Cat onset	23	94742
+379.204	0.0	Sequence Buffer start	61	94801
+387.272	0.0	Sequence Buffer stop	62	96818
+388.232	0.0	sequencesound coin	71	97058
+388.732	0.0	cue Face	11	97183
+392.048	0.0	sequence House onset	22	98012
+392.204	0.0	sequence Cat onset	23	98051
+392.368	0.0	sequence Shoe onset	24	98092
+392.536	0.0	sequence Face onset	21	98134
+392.704	0.0	sequence Chair onset	25	98176
+392.872	0.0	Sequence Buffer start	61	98218
+401.24	0.0	Sequence Buffer stop	62	100310
+402.268	0.0	sequencesound coin	71	100567
+402.768	0.0	cue House	12	100692
+406.084	0.0	sequence Shoe onset	24	101521
+406.32	0.0	sequence House onset	22	101580
+406.556	0.0	sequence Chair onset	25	101639
+406.788	0.0	sequence Cat onset	23	101697
+407.024	0.0	sequence Face onset	21	101756
+407.256	0.0	Sequence Buffer start	61	101814
+415.34	0.0	Sequence Buffer stop	62	103835
+416.036	0.0	sequencesound coin	71	104009
+416.54	0.0	cue Cat	13	104135
+419.852	0.0	sequence Shoe onset	24	104963
+419.972	0.0	sequence Face onset	21	104993
+420.108	0.0	sequence Cat onset	23	105027
+420.24	0.0	sequence Chair onset	25	105060
+420.376	0.0	sequence House onset	22	105094
+420.508	0.0	Sequence Buffer start	61	105127
+429.048	0.0	Sequence Buffer stop	62	107262
+429.82	0.0	sequencesound coin	71	107455
+430.324	0.0	cue Face	11	107581
+433.636	0.0	sequence House onset	22	108409
+434.24	0.0	sequence Chair onset	25	108560
+434.86	0.0	sequence Cat onset	23	108715
+435.476	0.0	sequence Face onset	21	108869
+436.096	0.0	sequence Shoe onset	24	109024
+436.712	0.0	Sequence Buffer start	61	109178
+442.86	0.0	Sequence Buffer stop	62	110715
+443.504	0.0	sequencesound coin	71	110876
+455.136	0.0	Break stop	92	113784
+455.148	0.0	fixation pre 1	81	113787
+458.96	0.0	localizer Shoe onset	4	114740
+461.332	0.0	localizer Cat onset	3	115333
+464.556	0.0	localizer House distractor onset	102	116139
+465.152	0.0	localizer sound coin	31	116288
+468.676	0.0	localizer Chair onset	5	117169
+471.812	0.0	localizer Shoe distractor onset	104	117953
+472.36	0.0	localizer sound coin	31	118090
+475.516	0.0	localizer Chair onset	5	118879
+479.204	0.0	localizer Chair onset	5	119801
+482.928	0.0	localizer Face distractor onset	101	120732
+483.556	0.0	localizer sound coin	31	120889
+486.548	0.0	localizer Shoe onset	4	121637
+489.952	0.0	localizer Shoe onset	4	122488
+493.308	0.0	localizer Face onset	1	123327
+497.348	0.0	localizer Chair distractor onset	105	124337
+497.976	0.0	localizer sound coin	31	124494
+500.448	0.0	localizer House onset	2	125112
+504.104	0.0	localizer Cat onset	3	126026
+507.624	0.0	localizer Face onset	1	126906
+510.964	0.0	localizer Cat distractor onset	103	127741
+511.496	0.0	localizer sound coin	31	127874
+513.568	0.0	localizer Chair onset	5	128392
+517.088	0.0	localizer Cat onset	3	129272
+520.692	0.0	localizer Cat onset	3	130173
+524.096	0.0	localizer Shoe onset	4	131024
+527.652	0.0	localizer House onset	2	131913
+530.876	0.0	localizer House onset	2	132719
+533.844	0.0	localizer Face onset	1	133461
+537.048	0.0	localizer Face onset	1	134262
+541.472	0.0	localizer House onset	2	135368
+544.936	0.0	fixation pre 2	82	136234
+548.444	0.0	cue Shoe	14	137111
+551.756	0.0	sequence Face onset	21	137939
+551.896	0.0	sequence Chair onset	25	137974
+552.032	0.0	sequence House onset	22	138008
+552.164	0.0	sequence Cat onset	23	138041
+552.296	0.0	sequence Shoe onset	24	138074
+552.432	0.0	Sequence Buffer start	61	138108
+560.96	0.0	Sequence Buffer stop	62	140240
+561.844	0.0	sequence sound error	70	140461
+562.348	0.0	cue Face	11	140587
+565.66	0.0	sequence Chair onset	25	141415
+566.284	0.0	sequence House onset	22	141571
+566.9	0.0	sequence Cat onset	23	141725
+567.52	0.0	sequence Face onset	21	141880
+568.136	0.0	sequence Shoe onset	24	142034
+568.752	0.0	Sequence Buffer start	61	142188
+574.9	0.0	Sequence Buffer stop	62	143725
+575.628	0.0	sequencesound coin	71	143907
+576.132	0.0	cue Cat	13	144033
+579.444	0.0	sequence House onset	22	144861
+580.052	0.0	sequence Chair onset	25	145013
+580.668	0.0	sequence Cat onset	23	145167
+581.288	0.0	sequence Face onset	21	145322
+581.904	0.0	sequence Shoe onset	24	145476
+582.52	0.0	Sequence Buffer start	61	145630
+588.664	0.0	Sequence Buffer stop	62	147166
+589.38	0.0	sequencesound coin	71	147345
+589.88	0.0	cue House	12	147470
+593.2	0.0	sequence Shoe onset	24	148300
+593.448	0.0	sequence House onset	22	148362
+593.688	0.0	sequence Chair onset	25	148422
+593.92	0.0	sequence Cat onset	23	148480
+594.152	0.0	sequence Face onset	21	148538
+594.388	0.0	Sequence Buffer start	61	148597
+602.448	0.0	Sequence Buffer stop	62	150612
+603.248	0.0	sequencesound coin	71	150812
+603.752	0.0	cue Shoe	14	150938
+607.064	0.0	sequence House onset	22	151766
+607.236	0.0	sequence Cat onset	23	151809
+607.404	0.0	sequence Shoe onset	24	151851
+607.568	0.0	sequence Face onset	21	151892
+607.736	0.0	sequence Chair onset	25	151934
+607.904	0.0	Sequence Buffer start	61	151976
+616.288	0.0	Sequence Buffer stop	62	154072
+617.048	0.0	sequencesound coin	71	154262
+617.552	0.0	cue Cat	13	154388
+620.864	0.0	sequence Shoe onset	24	155216
+621.088	0.0	sequence House onset	22	155272
+621.32	0.0	sequence Chair onset	25	155330
+621.556	0.0	sequence Face onset	21	155389
+621.788	0.0	sequence Cat onset	23	155447
+622.024	0.0	Sequence Buffer start	61	155506
+630.072	0.0	Sequence Buffer stop	62	157518
+631.336	0.0	sequence sound error	70	157834
+631.84	0.0	cue Chair	15	157960
+635.148	0.0	sequence Shoe onset	24	158787
+635.288	0.0	sequence Face onset	21	158822
+635.424	0.0	sequence Cat onset	23	158856
+635.556	0.0	sequence Chair onset	25	158889
+635.692	0.0	sequence House onset	22	158923
+635.824	0.0	Sequence Buffer start	61	158956
+644.356	0.0	Sequence Buffer stop	62	161089
+645.788	0.0	sequence sound error	70	161447
+646.288	0.0	cue Cat	13	161572
+649.604	0.0	sequence House onset	22	162401
+649.776	0.0	sequence Face onset	21	162444
+649.944	0.0	sequence Cat onset	23	162486
+650.112	0.0	sequence Chair onset	25	162528
+650.276	0.0	sequence Shoe onset	24	162569
+650.444	0.0	Sequence Buffer start	61	162611
+658.844	0.0	Sequence Buffer stop	62	164711
+659.592	0.0	sequencesound coin	71	164898
+660.088	0.0	fixation pre 1	81	165022
+663.896	0.0	localizer Cat onset	3	165974
+667.068	0.0	localizer Face distractor onset	101	166767
+667.752	0.0	localizer sound coin	31	166938
+670.556	0.0	localizer Chair onset	5	167639
+673.344	0.0	localizer Face onset	1	168336
+676.048	0.0	localizer Cat onset	3	169012
+678.684	0.0	localizer Cat onset	3	169671
+681.84	0.0	localizer House onset	2	170460
+685.244	0.0	localizer Cat distractor onset	103	171311
+685.976	0.0	localizer sound coin	31	171494
+687.78	0.0	localizer Shoe onset	4	171945
+690.784	0.0	localizer House onset	2	172696
+693.72	0.0	localizer Shoe onset	4	173430
+696.892	0.0	localizer Face onset	1	174223
+699.56	0.0	localizer Face onset	1	174890
+703.084	0.0	localizer House onset	2	175771
+705.836	0.0	localizer Chair onset	5	176459
+708.808	0.0	localizer Chair onset	5	177202
+711.596	0.0	localizer House onset	2	177899
+714.2	0.0	localizer House distractor onset	102	178550
+714.796	0.0	localizer sound coin	31	178699
+717.2	0.0	localizer Face onset	1	179300
+720.408	0.0	localizer Shoe distractor onset	104	180102
+721.052	0.0	localizer sound coin	31	180263
+722.66	0.0	localizer Shoe onset	4	180665
+727.18	0.0	localizer Chair distractor onset	105	181795
+728.064	0.0	localizer sound coin	31	182016
+731.104	0.0	localizer Cat onset	3	182776
+734.36	0.0	localizer Chair onset	5	183590
+737.696	0.0	localizer Shoe onset	4	184424
+740.412	0.0	fixation pre 2	82	185103
+743.92	0.0	cue Shoe	14	185980
+747.232	0.0	sequence Face onset	21	186808
+747.372	0.0	sequence Chair onset	25	186843
+747.504	0.0	sequence House onset	22	186876
+747.64	0.0	sequence Cat onset	23	186910
+747.772	0.0	sequence Shoe onset	24	186943
+747.904	0.0	Sequence Buffer start	61	186976
+756.444	0.0	Sequence Buffer stop	62	189111
+757.3	0.0	sequencesound coin	71	189325
+757.804	0.0	cue Chair	15	189451
+761.116	0.0	sequence Shoe onset	24	190279
+761.256	0.0	sequence Face onset	21	190314
+761.392	0.0	sequence Cat onset	23	190348
+761.524	0.0	sequence Chair onset	25	190381
+761.656	0.0	sequence House onset	22	190414
+761.792	0.0	Sequence Buffer start	61	190448
+770.336	0.0	Sequence Buffer stop	62	192584
+771.252	0.0	sequencesound coin	71	192813
+771.756	0.0	cue Shoe	14	192939
+775.068	0.0	sequence Chair onset	25	193767
+775.692	0.0	sequence House onset	22	193923
+776.308	0.0	sequence Cat onset	23	194077
+776.928	0.0	sequence Face onset	21	194232
+777.544	0.0	sequence Shoe onset	24	194386
+778.16	0.0	Sequence Buffer start	61	194540
+784.304	0.0	Sequence Buffer stop	62	196076
+785.004	0.0	sequencesound coin	71	196251
+785.508	0.0	cue Chair	15	196377
+788.82	0.0	sequence Shoe onset	24	197205
+789.06	0.0	sequence House onset	22	197265
+789.292	0.0	sequence Chair onset	25	197323
+789.528	0.0	sequence Cat onset	23	197382
+789.76	0.0	sequence Face onset	21	197440
+789.992	0.0	Sequence Buffer start	61	197498
+798.064	0.0	Sequence Buffer stop	62	199516
+798.872	0.0	sequencesound coin	71	199718
+799.376	0.0	cue Cat	13	199844
+802.688	0.0	sequence House onset	22	200672
+803.296	0.0	sequence Chair onset	25	200824
+803.912	0.0	sequence Cat onset	23	200978
+804.528	0.0	sequence Face onset	21	201132
+805.148	0.0	sequence Shoe onset	24	201287
+805.764	0.0	Sequence Buffer start	61	201441
+811.904	0.0	Sequence Buffer stop	62	202976
+812.656	0.0	sequencesound coin	71	203164
+813.16	0.0	cue Chair	15	203290
+816.472	0.0	sequence House onset	22	204118
+816.648	0.0	sequence Face onset	21	204162
+816.812	0.0	sequence Cat onset	23	204203
+816.98	0.0	sequence Chair onset	25	204245
+817.144	0.0	sequence Shoe onset	24	204286
+817.312	0.0	Sequence Buffer start	61	204328
+825.688	0.0	Sequence Buffer stop	62	206422
+826.392	0.0	sequencesound coin	71	206598
+826.896	0.0	cue Cat	13	206724
+830.212	0.0	sequence Shoe onset	24	207553
+830.448	0.0	sequence House onset	22	207612
+830.68	0.0	sequence Chair onset	25	207670
+830.912	0.0	sequence Face onset	21	207728
+831.148	0.0	sequence Cat onset	23	207787
+831.384	0.0	Sequence Buffer start	61	207846
+839.448	0.0	Sequence Buffer stop	62	209862
+840.212	0.0	sequence sound error	70	210053
+840.712	0.0	cue Chair	15	210178
+844.024	0.0	sequence House onset	22	211006
+844.184	0.0	sequence Cat onset	23	211046
+844.348	0.0	sequence Shoe onset	24	211087
+844.516	0.0	sequence Face onset	21	211129
+844.68	0.0	sequence Chair onset	25	211170
+844.864	0.0	Sequence Buffer start	61	211216
+853.264	0.0	Sequence Buffer stop	62	213316
+854.144	0.0	sequencesound coin	71	213536
+863.156	0.0	Break stop	92	215789
+863.168	0.0	fixation pre 1	81	215792
+866.984	0.0	localizer House onset	2	216746
+869.6	0.0	localizer Cat onset	3	217400
+872.472	0.0	localizer Shoe distractor onset	104	218118
+873.12	0.0	localizer sound coin	31	218280
+876.344	0.0	localizer Shoe onset	4	219086
+879.048	0.0	localizer Cat distractor onset	103	219762
+879.612	0.0	localizer sound coin	31	219903
+882.888	0.0	localizer Cat onset	3	220722
+886.092	0.0	localizer Face onset	1	221523
+890.196	0.0	localizer Face onset	1	222549
+893.2	0.0	localizer Cat onset	3	223300
+896.888	0.0	localizer Chair onset	5	224222
+900.108	0.0	localizer Shoe onset	4	225027
+903.012	0.0	localizer Chair onset	5	225753
+906.652	0.0	localizer Chair onset	5	226663
+909.504	0.0	localizer Face onset	1	227376
+913.376	0.0	localizer Chair onset	5	228344
+916.048	0.0	localizer House onset	2	229012
+919.684	0.0	localizer Chair distractor onset	105	229921
+920.332	0.0	localizer sound coin	31	230083
+922.972	0.0	localizer Cat onset	3	230743
+927.096	0.0	localizer House distractor onset	102	231774
+927.692	0.0	localizer sound coin	31	231923
+930.952	0.0	localizer Face onset	1	232738
+933.488	0.0	localizer House onset	2	233372
+937.36	0.0	localizer Shoe onset	4	234340
+940.448	0.0	localizer Face distractor onset	101	235112
+941.06	0.0	localizer sound coin	31	235265
+943.616	0.0	localizer Shoe onset	4	235904
+947.172	0.0	localizer House onset	2	236793
+951.04	0.0	fixation pre 2	82	237760
+954.544	0.0	cue Face	11	238636
+957.86	0.0	sequence Shoe onset	24	239465
+958.08	0.0	sequence House onset	22	239520
+958.316	0.0	sequence Chair onset	25	239579
+958.548	0.0	sequence Face onset	21	239637
+958.784	0.0	sequence Cat onset	23	239696
+959.016	0.0	Sequence Buffer start	61	239754
+967.092	0.0	Sequence Buffer stop	62	241773
+967.828	0.0	sequencesound coin	71	241957
+968.332	0.0	cue Chair	15	242083
+971.644	0.0	sequence Shoe onset	24	242911
+971.884	0.0	sequence House onset	22	242971
+972.116	0.0	sequence Chair onset	25	243029
+972.352	0.0	sequence Cat onset	23	243088
+972.584	0.0	sequence Face onset	21	243146
+972.816	0.0	Sequence Buffer start	61	243204
+980.88	0.0	Sequence Buffer stop	62	245220
+981.632	0.0	sequencesound coin	71	245408
+982.132	0.0	cue House	12	245533
+985.448	0.0	sequence Shoe onset	24	246362
+985.584	0.0	sequence Face onset	21	246396
+985.72	0.0	sequence Cat onset	23	246430
+985.852	0.0	sequence Chair onset	25	246463
+985.984	0.0	sequence House onset	22	246496
+986.136	0.0	Sequence Buffer start	61	246534
+994.668	0.0	Sequence Buffer stop	62	248667
+995.68	0.0	sequencesound coin	71	248920
+996.184	0.0	cue Chair	15	249046
+999.496	0.0	sequence House onset	22	249874
+999.652	0.0	sequence Face onset	21	249913
+999.82	0.0	sequence Cat onset	23	249955
+999.988	0.0	sequence Chair onset	25	249997
+1000.152	0.0	sequence Shoe onset	24	250038
+1000.32	0.0	Sequence Buffer start	61	250080
+1008.712	0.0	Sequence Buffer stop	62	252178
+1009.648	0.0	sequencesound coin	71	252412
+1010.152	0.0	cue Chair	15	252538
+1013.464	0.0	sequence House onset	22	253366
+1013.64	0.0	sequence Cat onset	23	253410
+1013.804	0.0	sequence Shoe onset	24	253451
+1013.972	0.0	sequence Face onset	21	253493
+1014.14	0.0	sequence Chair onset	25	253535
+1014.304	0.0	Sequence Buffer start	61	253576
+1022.68	0.0	Sequence Buffer stop	62	255670
+1023.384	0.0	sequencesound coin	71	255846
+1023.888	0.0	cue House	12	255972
+1027.2	0.0	sequence Chair onset	25	256800
+1027.824	0.0	sequence House onset	22	256956
+1028.44	0.0	sequence Cat onset	23	257110
+1029.06	0.0	sequence Face onset	21	257265
+1029.676	0.0	sequence Shoe onset	24	257419
+1030.292	0.0	Sequence Buffer start	61	257573
+1036.444	0.0	Sequence Buffer stop	62	259111
+1037.136	0.0	sequencesound coin	71	259284
+1037.64	0.0	cue Cat	13	259410
+1040.952	0.0	sequence Face onset	21	260238
+1041.076	0.0	sequence Chair onset	25	260269
+1041.208	0.0	sequence House onset	22	260302
+1041.34	0.0	sequence Cat onset	23	260335
+1041.476	0.0	sequence Shoe onset	24	260369
+1041.608	0.0	Sequence Buffer start	61	260402
+1050.152	0.0	Sequence Buffer stop	62	262538
+1051.156	0.0	sequencesound coin	71	262789
+1051.656	0.0	cue Face	11	262914
+1054.968	0.0	sequence House onset	22	263742
+1055.596	0.0	sequence Chair onset	25	263899
+1056.212	0.0	sequence Cat onset	23	264053
+1056.828	0.0	sequence Face onset	21	264207
+1057.448	0.0	sequence Shoe onset	24	264362
+1058.064	0.0	Sequence Buffer start	61	264516
+1064.2	0.0	Sequence Buffer stop	62	266050
+1065.008	0.0	sequencesound coin	71	266252
+1065.508	0.0	fixation pre 1	81	266377
+1069.316	0.0	localizer Shoe distractor onset	104	267329
+1070.816	0.0	localizer sound error	30	267704
+1072.368	0.0	localizer Face onset	1	268092
+1076.128	0.0	localizer House onset	2	269032
+1079.88	0.0	localizer Chair onset	5	269970
+1083.516	0.0	localizer Shoe onset	4	270879
+1087.556	0.0	localizer Shoe onset	4	271889
+1091.344	0.0	localizer House onset	2	272836
+1095.82	0.0	localizer House onset	2	273955
+1099.672	0.0	localizer Cat onset	3	274918
+1102.608	0.0	localizer Cat onset	3	275652
+1105.996	0.0	localizer House distractor onset	102	276499
+1106.56	0.0	localizer sound coin	31	276640
+1108.3	0.0	localizer Shoe onset	4	277075
+1112.156	0.0	localizer Chair onset	5	278039
+1115.844	0.0	localizer Cat onset	3	278961
+1119.932	0.0	localizer Face distractor onset	101	279983
+1120.464	0.0	localizer sound coin	31	280116
+1123.52	0.0	localizer Face onset	1	280880
+1126.96	0.0	localizer Chair distractor onset	105	281740
+1127.536	0.0	localizer sound coin	31	281884
+1130.428	0.0	localizer Face onset	1	282607
+1133.284	0.0	localizer Cat distractor onset	103	283321
+1133.928	0.0	localizer sound coin	31	283482
+1136.036	0.0	localizer Chair onset	5	284009
+1139.224	0.0	localizer Chair onset	5	284806
+1143.548	0.0	localizer House onset	2	285887
+1146.888	0.0	localizer Face onset	1	286722
+1149.404	0.0	localizer Shoe onset	4	287351
+1152.876	0.0	localizer Cat onset	3	288219
+1156.376	0.0	fixation pre 2	82	289094
+1159.884	0.0	cue Cat	13	289971
+1163.196	0.0	sequence Shoe onset	24	290799
+1163.42	0.0	sequence House onset	22	290855
+1163.652	0.0	sequence Chair onset	25	290913
+1163.888	0.0	sequence Cat onset	23	290972
+1164.12	0.0	sequence Face onset	21	291030
+1164.352	0.0	Sequence Buffer start	61	291088
+1172.412	0.0	Sequence Buffer stop	62	293103
+1173.184	0.0	sequencesound coin	71	293296
+1173.684	0.0	cue Chair	15	293421
+1177.0	0.0	sequence House onset	22	294250
+1177.168	0.0	sequence Face onset	21	294292
+1177.336	0.0	sequence Cat onset	23	294334
+1177.504	0.0	sequence Chair onset	25	294376
+1177.672	0.0	sequence Shoe onset	24	294418
+1177.84	0.0	Sequence Buffer start	61	294460
+1186.224	0.0	Sequence Buffer stop	62	296556
+1187.268	0.0	sequencesound coin	71	296817
+1187.772	0.0	cue Cat	13	296943
+1191.084	0.0	sequence House onset	22	297771
+1191.688	0.0	sequence Chair onset	25	297922
+1192.308	0.0	sequence Cat onset	23	298077
+1192.924	0.0	sequence Face onset	21	298231
+1193.544	0.0	sequence Shoe onset	24	298386
+1194.16	0.0	Sequence Buffer start	61	298540
+1200.296	0.0	Sequence Buffer stop	62	300074
+1201.036	0.0	sequencesound coin	71	300259
+1201.536	0.0	cue Shoe	14	300384
+1204.848	0.0	sequence House onset	22	301212
+1205.024	0.0	sequence Cat onset	23	301256
+1205.192	0.0	sequence Shoe onset	24	301298
+1205.356	0.0	sequence Face onset	21	301339
+1205.524	0.0	sequence Chair onset	25	301381
+1205.692	0.0	Sequence Buffer start	61	301423
+1214.084	0.0	Sequence Buffer stop	62	303521
+1214.972	0.0	sequencesound coin	71	303743
+1215.472	0.0	cue Shoe	14	303868
+1218.784	0.0	sequence Chair onset	25	304696
+1219.408	0.0	sequence House onset	22	304852
+1220.028	0.0	sequence Cat onset	23	305007
+1220.648	0.0	sequence Face onset	21	305162
+1221.264	0.0	sequence Shoe onset	24	305316
+1221.88	0.0	Sequence Buffer start	61	305470
+1228.024	0.0	Sequence Buffer stop	62	307006
+1228.672	0.0	sequencesound coin	71	307168
+1229.176	0.0	cue Face	11	307294
+1232.488	0.0	sequence Shoe onset	24	308122
+1232.712	0.0	sequence House onset	22	308178
+1232.944	0.0	sequence Chair onset	25	308236
+1233.176	0.0	sequence Face onset	21	308294
+1233.412	0.0	sequence Cat onset	23	308353
+1233.66	0.0	Sequence Buffer start	61	308415
+1241.736	0.0	Sequence Buffer stop	62	310434
+1242.456	0.0	sequencesound coin	71	310614
+1242.96	0.0	cue House	12	310740
+1246.272	0.0	sequence Face onset	21	311568
+1246.412	0.0	sequence Chair onset	25	311603
+1246.544	0.0	sequence House onset	22	311636
+1246.68	0.0	sequence Cat onset	23	311670
+1246.812	0.0	sequence Shoe onset	24	311703
+1246.944	0.0	Sequence Buffer start	61	311736
+1255.496	0.0	Sequence Buffer stop	62	313874
+1256.976	0.0	sequencesound coin	71	314244
+1257.48	0.0	cue Chair	15	314370
+1260.792	0.0	sequence Shoe onset	24	315198
+1260.928	0.0	sequence Face onset	21	315232
+1261.064	0.0	sequence Cat onset	23	315266
+1261.196	0.0	sequence Chair onset	25	315299
+1261.332	0.0	sequence House onset	22	315333
+1261.464	0.0	Sequence Buffer start	61	315366
+1270.008	0.0	Sequence Buffer stop	62	317502
+1270.744	0.0	sequencesound coin	71	317686
+1280.288	0.0	Break stop	92	320072
+1280.304	0.0	fixation pre 1	81	320076
+1284.116	0.0	localizer House onset	2	321029
+1286.904	0.0	localizer Cat onset	3	321726
+1290.14	0.0	localizer Chair onset	5	322535
+1293.512	0.0	localizer House onset	2	323378
+1296.88	0.0	localizer Chair distractor onset	105	324220
+1297.428	0.0	localizer sound coin	31	324357
+1300.352	0.0	localizer Chair onset	5	325088
+1303.672	0.0	localizer Face onset	1	325918
+1307.328	0.0	localizer Face onset	1	326832
+1311.0	0.0	localizer Shoe onset	4	327750
+1314.656	0.0	localizer Chair onset	5	328664
+1318.108	0.0	localizer Shoe onset	4	329527
+1321.464	0.0	localizer Face distractor onset	101	330366
+1322.028	0.0	localizer sound coin	31	330507
+1323.968	0.0	localizer Cat onset	3	330992
+1327.32	0.0	localizer Face onset	1	331830
+1329.76	0.0	localizer House distractor onset	102	332440
+1330.336	0.0	localizer sound coin	31	332584
+1333.396	0.0	localizer Shoe onset	4	333349
+1335.848	0.0	localizer Shoe distractor onset	104	333962
+1336.38	0.0	localizer sound coin	31	334095
+1339.772	0.0	localizer Cat onset	3	334943
+1344.028	0.0	localizer Cat onset	3	336007
+1347.464	0.0	localizer Shoe onset	4	336866
+1351.204	0.0	localizer House onset	2	337801
+1354.14	0.0	localizer Face onset	1	338535
+1357.828	0.0	localizer Chair onset	5	339457
+1361.368	0.0	localizer Cat distractor onset	103	340342
+1361.864	0.0	localizer sound coin	31	340466
+1364.752	0.0	localizer House onset	2	341188
+1367.772	0.0	fixation pre 2	82	341943
+1371.28	0.0	cue Face	11	342820
+1374.592	0.0	sequence Shoe onset	24	343648
+1374.832	0.0	sequence House onset	22	343708
+1375.064	0.0	sequence Chair onset	25	343766
+1375.296	0.0	sequence Face onset	21	343824
+1375.532	0.0	sequence Cat onset	23	343883
+1375.764	0.0	Sequence Buffer start	61	343941
+1383.84	0.0	Sequence Buffer stop	62	345960
+1384.66	0.0	sequencesound coin	71	346165
+1385.16	0.0	cue Face	11	346290
+1388.476	0.0	sequence Shoe onset	24	347119
+1388.7	0.0	sequence House onset	22	347175
+1388.932	0.0	sequence Chair onset	25	347233
+1389.168	0.0	sequence Cat onset	23	347292
+1389.4	0.0	sequence Face onset	21	347350
+1389.632	0.0	Sequence Buffer start	61	347408
+1397.704	0.0	Sequence Buffer stop	62	349426
+1398.444	0.0	sequence sound error	70	349611
+1398.948	0.0	cue Chair	15	349737
+1402.26	0.0	sequence Chair onset	25	350565
+1402.884	0.0	sequence House onset	22	350721
+1403.504	0.0	sequence Cat onset	23	350876
+1404.12	0.0	sequence Face onset	21	351030
+1404.736	0.0	sequence Shoe onset	24	351184
+1405.352	0.0	Sequence Buffer start	61	351338
+1411.492	0.0	Sequence Buffer stop	62	352873
+1412.148	0.0	sequencesound coin	71	353037
+1412.648	0.0	cue Cat	13	353162
+1415.96	0.0	sequence Shoe onset	24	353990
+1416.1	0.0	sequence Face onset	21	354025
+1416.236	0.0	sequence Cat onset	23	354059
+1416.368	0.0	sequence Chair onset	25	354092
+1416.504	0.0	sequence House onset	22	354126
+1416.636	0.0	Sequence Buffer start	61	354159
+1425.176	0.0	Sequence Buffer stop	62	356294
+1425.916	0.0	sequencesound coin	71	356479
+1426.416	0.0	cue Shoe	14	356604
+1429.728	0.0	sequence House onset	22	357432
+1429.888	0.0	sequence Cat onset	23	357472
+1430.052	0.0	sequence Shoe onset	24	357513
+1430.22	0.0	sequence Face onset	21	357555
+1430.388	0.0	sequence Chair onset	25	357597
+1430.552	0.0	Sequence Buffer start	61	357638
+1438.936	0.0	Sequence Buffer stop	62	359734
+1439.752	0.0	sequencesound coin	71	359938
+1440.252	0.0	cue Shoe	14	360063
+1443.564	0.0	sequence House onset	22	360891
+1444.172	0.0	sequence Chair onset	25	361043
+1444.788	0.0	sequence Cat onset	23	361197
+1445.408	0.0	sequence Face onset	21	361352
+1446.024	0.0	sequence Shoe onset	24	361506
+1446.64	0.0	Sequence Buffer start	61	361660
+1452.8	0.0	Sequence Buffer stop	62	363200
+1453.684	0.0	sequencesound coin	71	363421
+1454.188	0.0	cue Face	11	363547
+1457.5	0.0	sequence House onset	22	364375
+1457.672	0.0	sequence Face onset	21	364418
+1457.84	0.0	sequence Cat onset	23	364460
+1458.008	0.0	sequence Chair onset	25	364502
+1458.172	0.0	sequence Shoe onset	24	364543
+1458.34	0.0	Sequence Buffer start	61	364585
+1466.72	0.0	Sequence Buffer stop	62	366680
+1467.352	0.0	sequencesound coin	71	366838
+1467.856	0.0	cue Chair	15	366964
+1471.168	0.0	sequence Face onset	21	367792
+1471.292	0.0	sequence Chair onset	25	367823
+1471.424	0.0	sequence House onset	22	367856
+1471.576	0.0	sequence Cat onset	23	367894
+1471.708	0.0	sequence Shoe onset	24	367927
+1471.84	0.0	Sequence Buffer start	61	367960
+1480.376	0.0	Sequence Buffer stop	62	370094
+1481.036	0.0	sequencesound coin	71	370259
+1481.536	0.0	fixation pre 1	81	370384
+1485.344	0.0	localizer Shoe onset	4	371336
+1488.816	0.0	localizer Face distractor onset	101	372204
+1489.316	0.0	localizer sound coin	31	372329
+1492.304	0.0	localizer Chair onset	5	373076
+1495.308	0.0	localizer Cat distractor onset	103	373827
+1495.856	0.0	localizer sound coin	31	373964
+1499.064	0.0	localizer Chair onset	5	374766
+1502.784	0.0	localizer Face onset	1	375696
+1506.492	0.0	localizer Cat onset	3	376623
+1509.96	0.0	localizer House onset	2	377490
+1513.08	0.0	localizer Chair onset	5	378270
+1516.104	0.0	localizer Chair onset	5	379026
+1520.344	0.0	localizer Shoe onset	4	380086
+1523.712	0.0	localizer Chair distractor onset	105	380928
+1524.228	0.0	localizer sound coin	31	381057
+1526.452	0.0	localizer House onset	2	381613
+1529.536	0.0	localizer Face onset	1	382384
+1532.592	0.0	localizer Shoe onset	4	383148
+1535.36	0.0	localizer Shoe onset	4	383840
+1538.7	0.0	localizer House onset	2	384675
+1541.22	0.0	localizer Shoe distractor onset	104	385305
+1541.768	0.0	localizer sound coin	31	385442
+1544.192	0.0	localizer Cat onset	3	386048
+1546.76	0.0	localizer Face onset	1	386690
+1549.748	0.0	localizer Face onset	1	387437
+1552.684	0.0	localizer House onset	2	388171
+1555.608	0.0	localizer House distractor onset	102	388902
+1556.22	0.0	localizer sound coin	31	389055
+1559.412	0.0	localizer Cat onset	3	389853
+1562.532	0.0	localizer Cat onset	3	390633
+1565.148	0.0	fixation pre 2	82	391287
+1568.656	0.0	cue Shoe	14	392164
+1571.968	0.0	sequence House onset	22	392992
+1572.124	0.0	sequence Face onset	21	393031
+1572.288	0.0	sequence Cat onset	23	393072
+1572.456	0.0	sequence Chair onset	25	393114
+1572.624	0.0	sequence Shoe onset	24	393156
+1572.792	0.0	Sequence Buffer start	61	393198
+1581.172	0.0	Sequence Buffer stop	62	395293
+1581.92	0.0	sequencesound coin	71	395480
+1582.424	0.0	cue Face	11	395606
+1585.736	0.0	sequence Shoe onset	24	396434
+1585.96	0.0	sequence House onset	22	396490
+1586.192	0.0	sequence Chair onset	25	396548
+1586.424	0.0	sequence Face onset	21	396606
+1586.66	0.0	sequence Cat onset	23	396665
+1586.892	0.0	Sequence Buffer start	61	396723
+1594.96	0.0	Sequence Buffer stop	62	398740
+1595.688	0.0	sequencesound coin	71	398922
+1596.192	0.0	cue House	12	399048
+1599.504	0.0	sequence House onset	22	399876
+1600.128	0.0	sequence Chair onset	25	400032
+1600.744	0.0	sequence Cat onset	23	400186
+1601.36	0.0	sequence Face onset	21	400340
+1601.98	0.0	sequence Shoe onset	24	400495
+1602.596	0.0	Sequence Buffer start	61	400649
+1608.748	0.0	Sequence Buffer stop	62	402187
+1609.504	0.0	sequencesound coin	71	402376
+1610.008	0.0	cue Cat	13	402502
+1613.32	0.0	sequence Shoe onset	24	403330
+1613.544	0.0	sequence House onset	22	403386
+1613.776	0.0	sequence Chair onset	25	403444
+1614.012	0.0	sequence Cat onset	23	403503
+1614.244	0.0	sequence Face onset	21	403561
+1614.48	0.0	Sequence Buffer start	61	403620
+1622.56	0.0	Sequence Buffer stop	62	405640
+1623.34	0.0	sequencesound coin	71	405835
+1623.844	0.0	cue Shoe	14	405961
+1627.156	0.0	sequence Face onset	21	406789
+1627.296	0.0	sequence Chair onset	25	406824
+1627.428	0.0	sequence House onset	22	406857
+1627.564	0.0	sequence Cat onset	23	406891
+1627.696	0.0	sequence Shoe onset	24	406924
+1627.832	0.0	Sequence Buffer start	61	406958
+1636.372	0.0	Sequence Buffer stop	62	409093
+1637.128	0.0	sequencesound coin	71	409282
+1637.632	0.0	cue Chair	15	409408
+1640.944	0.0	sequence Shoe onset	24	410236
+1641.08	0.0	sequence Face onset	21	410270
+1641.216	0.0	sequence Cat onset	23	410304
+1641.344	0.0	sequence Chair onset	25	410336
+1641.48	0.0	sequence House onset	22	410370
+1641.616	0.0	Sequence Buffer start	61	410404
+1650.132	0.0	Sequence Buffer stop	62	412533
+1651.128	0.0	sequencesound coin	71	412782
+1651.632	0.0	cue Face	11	412908
+1654.944	0.0	sequence Chair onset	25	413736
+1655.552	0.0	sequence House onset	22	413888
+1656.168	0.0	sequence Cat onset	23	414042
+1656.784	0.0	sequence Face onset	21	414196
+1657.4	0.0	sequence Shoe onset	24	414350
+1658.02	0.0	Sequence Buffer start	61	414505
+1664.18	0.0	Sequence Buffer stop	62	416045
+1665.048	0.0	sequencesound coin	71	416262
+1665.548	0.0	cue Face	11	416387
+1668.864	0.0	sequence House onset	22	417216
+1669.016	0.0	sequence Cat onset	23	417254
+1669.184	0.0	sequence Shoe onset	24	417296
+1669.352	0.0	sequence Face onset	21	417338
+1669.52	0.0	sequence Chair onset	25	417380
+1669.684	0.0	Sequence Buffer start	61	417421
+1678.072	0.0	Sequence Buffer stop	62	419518
+1678.964	0.0	sequencesound coin	71	419741

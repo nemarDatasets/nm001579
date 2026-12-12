@@ -1,0 +1,10 @@
+1.1.0 2026-10-29
+	- Added pre-task (task-rest1) and post-task (task-rest2) resting-state recordings of all 30 participants, raw (resampled to 250 Hz) and preprocessed (/derivatives)
+	- Added code/convert_rest_to_bids.py, fixed mne-bids version and added missing packages in requirements.txt
+	- Added DatasetDOI and the DOI of the 3T dataset, mentioned the resting-state recordings in datacite.yml, fixed typos in README.md and citations
+
+0.0.1  Initial data acquired
+TODOs:
+	- verify and possibly extend information in participants.tsv (see for example http://datasets.datalad.org/?dir=/openfmri/ds000208)
+	- fill out dataset_description.json, README, sourcedata/README (if present)
+	- provide _events.tsv file for each _bold.nii.gz with onsets of events (see  '8.5 Task events'  of BIDS specification)

@@ -1,0 +1,79 @@
+authors:
+  -
+    firstname: "Simon"
+    lastname: "Kern"
+    affiliation: "Central Institute of Mental Health, Mannheim, Germany"
+    id: "ORCID:0000-0002-9050-9040"
+  -
+    firstname: "Lennart"
+    lastname: "Wittkuhn"
+    affiliation: "Max Planck Institute for Human Development, Max Planck UCL Centre for Computational Psychiatry and Ageing Research, Berlin, Germany"
+    id: "ORCID:0000-0003-2966-6888"
+  -
+    firstname: "Elena"
+    lastname: "Buss"
+    affiliation: "Central Institute of Mental Health, Mannheim, Germany"
+    id: "ORCID:0009-0002-6767-0095"
+  -
+    firstname: "Nicolas W."
+    lastname: "Schuck"
+    affiliation: "Max Planck Institute for Human Development, Max Planck UCL Centre for Computational Psychiatry and Ageing Research, Berlin, Germany"
+    id: "ORCID:0000-0002-0150-8776"
+  -
+    firstname: "Gordon B."
+    lastname: "Feld"
+    affiliation: "Central Institute of Mental Health, Mannheim, Germany; University of Heidelberg, Heidelberg, Germany"
+    id: "ORCID:0000-0002-1238-9493"
+
+# A title to describe the published resource.
+title: "FASTIMAGES - benchmark for human replay detection (MEG)"
+
+# Additional information about the resource, e.g., a brief abstract.
+description: |
+  This dataset is the MEG portion of FASTIMAGES, a combined MEG and fMRI benchmark dataset for validating neural sequence replay detection methods in human neuroimaging data according to the Brain Imaging Data Structure (BIDS).
+  Neural replay of past experiences has emerged as a widespread phenomenon hypothesized to be involved in many different cognitive processes, including decision making, memory consolidation, and planning.
+  Yet, validating statistical methods used to detect replay is challenging due to the lack of a ground truth.
+  FASTIMAGES addresses this by providing fast visual sequences of known structure that produce ground-truth neural activation sequences, paralleling the properties of replay.
+  Thirty healthy participants (age: M = 24.2 years, SD = 2.9 years, range 20-35 years, 9 male, 21 female) were recorded with a MEGIN TRIUX MEG system (306 sensors) while viewing grayscale images of five categories (cat, chair, face, house, shoe) in a localizer condition and in fast sequence conditions with four onset-to-onset intervals (132, 164, 228, and 612 ms).
+  In addition, a pre-task and a post-task resting-state recording (5-7 min each) is included for every participant.
+  The dataset enables benchmarking of sequence detection algorithms such as Temporally Delayed Linear Modelling (TDLM) and Slope Order Dynamic Analysis (SODA), and serves as an upper bound on method sensitivity under best-case conditions.
+
+# List of keywords the resource should be associated with.
+# Give as many keywords as possible, to make the resource findable.
+keywords:
+  - cognitive neuroscience
+  - magnetoencephalography
+  - neural replay
+  - sequence detection
+  - TDLM
+  - benchmark
+  - human neuroimaging
+  - resting state
+
+license:
+  name: "Creative Commons Attribution 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+
+funding:
+  - "DFG, Emmy-Noether Grant 404679789"
+  - "European Union, ERC Consolidator Grant 101170886"
+  - "German Academic Scholarship Foundation"
+  - "Max Planck Society, Independent Max Planck Research Group Grant M.TN.A.BILD0004"
+  - "European Union, ERC Starting Grant ERC-2019-StG REPLAY-852669"
+
+references:
+  -
+    id: "doi:10.64898/2026.05.26.727586"
+    reftype: "IsSupplementTo"
+    citation: "Kern S, Wittkuhn L, Buss E, Schuck NW, Feld GB (2026). FASTIMAGES: Validating replay detection methods in human neuroimaging using a combined MEG and fMRI dataset. bioRxiv. https://doi.org/10.64898/2026.05.26.727586"
+  -
+    id: "url:https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark"
+    reftype: "IsReferencedBy"
+    citation: "FASTIMAGES-benchmark: Analysis code for the FASTIMAGES benchmark. GitHub. https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark"
+  -
+    id: "doi:10.12751/g-node.2ycp4w"
+    reftype: "IsReferencedBy"
+    citation: "Wittkuhn L, Kern S, Schuck NW (2026). FASTIMAGES - benchmark for human replay detection (3T). G-Node. https://doi.org/10.12751/g-node.2ycp4w"
+
+resourcetype: Dataset
+templateversion: 1.2
