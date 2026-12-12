@@ -2,3 +2,4 @@
 requirements.txt
 Makefile
 datacite.yml
+.nemar/

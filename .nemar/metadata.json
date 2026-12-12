@@ -1,0 +1,138 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Simon Kern": {
+      "orcid": "0000-0002-9050-9040",
+      "affiliations": [
+        {
+          "name": "Central Institute of Mental Health;"
+        }
+      ]
+    },
+    "Lennart Wittkuhn": {
+      "orcid": "0000-0003-2966-6888",
+      "affiliations": [
+        {
+          "name": "University of Hamburg"
+        }
+      ]
+    },
+    "Elena Buss": {
+      "orcid": "0009-0002-6767-0095",
+      "affiliations": [
+        {
+          "name": "Central Institute of Mental Health;"
+        }
+      ]
+    },
+    "Nicolas W. Schuck": {},
+    "Gordon B. Feld": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.05.26.727586",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.12751/g-node.2ycp4w",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001579",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001579",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "German Academic Scholarship Foundation"
+    },
+    {
+      "funder_name": "DFG",
+      "award_number": "404679789",
+      "award_title": "Emmy-Noether Grant"
+    },
+    {
+      "funder_name": "European Union",
+      "award_number": "101170886",
+      "award_title": "ERC Consolidator Grant"
+    },
+    {
+      "funder_name": "Max Planck Society",
+      "award_number": "M.TN.A.BILD0004",
+      "award_title": "Independent Max Planck Research Group Grant"
+    },
+    {
+      "funder_name": "European Union",
+      "award_number": "ERC-2019-StG REPLAY-852669",
+      "award_title": "ERC Starting Grant"
+    }
+  ],
+  "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
+  "license": "CC-BY-4.0",
+  "modalities": [
+    "beh",
+    "meg"
+  ],
+  "resource_type_specific": "Neuroimaging Dataset",
+  "sizes": [
+    "8.30 MB (4 files)"
+  ],
+  "formats": [
+    ".dat",
+    ".env",
+    ".fif",
+    ".json",
+    ".md",
+    ".py",
+    ".sbatch",
+    ".sh",
+    ".tsv",
+    ".txt",
+    ".xlsx",
+    ".yml"
+  ],
+  "description": "This dataset provides magnetoencephalography (MEG) recordings from a replication of Wittkuhn et al. 2021, designed as a benchmark for validating human replay detection methods. It includes raw BIDS-formatted MEG data for the main task and for pre- and post-task resting-state recordings, as well as preprocessed derivatives. It complements a companion 3T fMRI dataset collected within the same FASTIMAGES project.",
+  "methods_description": "MEG data were recorded at 250 Hz for the main task and for resting-state sessions of about 5-7 minutes before and after the task. Raw data were processed with MNE maxfilter, with missing cHPI segments interpolated. Preprocessed 100 Hz derivatives were generated with mne-bids-pipeline (v1.10.0), using shared ICA and a common head position across tasks. MRI images were defaced and are not publicly shared.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "replay detection"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "benchmark"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "7a4f98991014bff63f9677304f5a2803d17e1007836daeb39cf52b44a279ee4b"
+}
