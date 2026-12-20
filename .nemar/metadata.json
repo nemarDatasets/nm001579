@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
+  "description": "FASTIMAGES is a benchmark MEG dataset for validating human replay detection methods. It contains raw BIDS-formatted recordings from 30 participants, covering a main task and pre- and post-task resting-state sessions, plus 11 empty-room noise recordings. Preprocessed derivatives produced with mne-bids-pipeline are included. The dataset is a companion to a 3T fMRI dataset collected for the same benchmark.",
+  "methods_description": "MEG data were recorded at 250 Hz with 331 channels per participant recording (main task, rest1, rest2), and empty-room recordings at 1000 Hz. Raw data were processed with MaxFilter (via MNE), and derivatives were generated with mne-bids-pipeline, including ICA and downsampling to 100 Hz. Anatomical MRI images were defaced and are not shared publicly.",
+  "license": "CC-BY-4.0",
   "authors": {
     "Simon Kern": {
       "orcid": "0000-0002-9050-9040",
@@ -29,6 +33,28 @@
     "Nicolas W. Schuck": {},
     "Gordon B. Feld": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "replay detection"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "benchmark"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.64898/2026.05.26.727586",
@@ -59,6 +85,11 @@
       "identifier": "10.1038/sdata.2018.110",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.12751/g-node.v7piyw",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -71,7 +102,7 @@
       "award_title": "Emmy-Noether Grant"
     },
     {
-      "funder_name": "European Union",
+      "funder_name": "European Research Council",
       "award_number": "101170886",
       "award_title": "ERC Consolidator Grant"
     },
@@ -81,18 +112,16 @@
       "award_title": "Independent Max Planck Research Group Grant"
     },
     {
-      "funder_name": "European Union",
+      "funder_name": "European Research Council",
       "award_number": "ERC-2019-StG REPLAY-852669",
       "award_title": "ERC Starting Grant"
     }
   ],
-  "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
-  "license": "CC-BY-4.0",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "meg"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "8.30 MB (4 files)"
   ],
@@ -110,29 +139,7 @@
     ".xlsx",
     ".yml"
   ],
-  "description": "This dataset provides magnetoencephalography (MEG) recordings from a replication of Wittkuhn et al. 2021, designed as a benchmark for validating human replay detection methods. It includes raw BIDS-formatted MEG data for the main task and for pre- and post-task resting-state recordings, as well as preprocessed derivatives. It complements a companion 3T fMRI dataset collected within the same FASTIMAGES project.",
-  "methods_description": "MEG data were recorded at 250 Hz for the main task and for resting-state sessions of about 5-7 minutes before and after the task. Raw data were processed with MNE maxfilter, with missing cHPI segments interpolated. Preprocessed 100 Hz derivatives were generated with mne-bids-pipeline (v1.10.0), using shared ICA and a common head position across tasks. MRI images were defaced and are not publicly shared.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "replay detection"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "benchmark"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "7a4f98991014bff63f9677304f5a2803d17e1007836daeb39cf52b44a279ee4b"
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "source_hash": "123cc1491c3dce02b0b5d5b525e4a014f577ab744c53faed769503e17996ae49"
 }
