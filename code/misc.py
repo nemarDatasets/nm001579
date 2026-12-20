@@ -3,7 +3,7 @@
 """
 Created on Fri Aug  8 11:43:48 2025
 
-@author: simon.kern
+@author: <PATH_TO_DATA>
 """
 import os
 from functools import cache

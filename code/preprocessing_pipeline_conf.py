@@ -35,7 +35,7 @@ from mne_bids import BIDSPath
 
 # the BIDS root is the parent directory of this config file (code/)
 bids_root: PathLike | None = os.path.abspath(os.path.join(os.path.dirname(__file__), os.pardir))
-deriv_root: PathLike = os.path.join(bids_root, 'derivatives')  # Save all processed data under /derivatives/
+deriv_root: PathLike = os.path.join(bids_root, 'derivatives')  # Save all processed data under derivatives/
 # subjects_dir: Optional[PathLike] = f"{deriv_root}/freesurfer/subjects/"  # Path to FreeSurfer subject reconstructions
 interactive: bool = False  # Disable interactive elements
 # sessions: Literal["all"] = "all"  # Process all sessions

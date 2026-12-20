@@ -3,7 +3,7 @@
 """
 Created on Mon Oct 21 15:56:57 2024
 
-@author: simon.kern
+@author: <PATH_TO_DATA>
 """
 import os
 import time
@@ -57,7 +57,7 @@ def recon_all(folder):
 
     return '\n'.join(lines)
 
-project_dir = '/zi/flstorage/group_klips/data/data/Fast-Replay-MEG/'
+project_dir = '<PATH_TO_DATA>/Fast-Replay-MEG/'
 subj_dir = f'{project_dir}/freesurfer/'
 folders = [f'{project_dir}/data-MRI/{x}' for x in os.listdir(project_dir + 'data-MRI')]
 folders = [f for f in folders if os.path.isdir(f)]

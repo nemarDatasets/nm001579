@@ -1,4 +1,4 @@
-﻿name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
 IASX+	MEGOTHER	V	0.10000000149011612	125.0	Internal Active Shielding	250.0	good	n/a
 IASX-	MEGOTHER	V	0.10000000149011612	125.0	Internal Active Shielding	250.0	good	n/a
 IASY+	MEGOTHER	V	0.10000000149011612	125.0	Internal Active Shielding	250.0	good	n/a

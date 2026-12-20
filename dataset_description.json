@@ -1,6 +1,8 @@
 {
     "Name": "FASTIMAGES - benchmark for human replay detection (MEG)",
     "BIDSVersion": "1.8.0",
+    "DatasetType": "raw",
+    "Version": "1.1.1",
     "License": "CC-BY-4.0",
     "Authors": [
         "Simon Kern",
@@ -18,10 +20,19 @@
         "Max Planck Society, Independent Max Planck Research Group Grant M.TN.A.BILD0004",
         "European Union, ERC Starting Grant ERC-2019-StG REPLAY-852669"
     ],
+    "EthicsApprovals": [
+        "The MEG study protocol was approved by Ethics Committee II of the University of Heidelberg (Protocol No. 2023-634), and all participants provided written informed consent prior to participation (Kern et al., 2026, bioRxiv, doi:10.64898/2026.05.26.727586)."
+    ],
     "ReferencesAndLinks": [
         "Kern S, Wittkuhn L, Buss E, Schuck NW, Feld GB (2026). FASTIMAGES: Validating replay detection methods in human neuroimaging using a combined MEG and fMRI dataset. bioRxiv. https://doi.org/10.64898/2026.05.26.727586",
         "https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark",
         "Wittkuhn L, Kern S, Schuck NW (2026). FASTIMAGES - benchmark for human replay detection (3T). G-Node. https://doi.org/10.12751/g-node.2ycp4w"
     ],
-    "DatasetDOI": "doi:10.12751/g-node.v7piyw"
+    "DatasetDOI": "doi:10.12751/g-node.v7piyw",
+    "SourceDatasets": [
+        {
+            "DOI": "10.12751/g-node.v7piyw",
+            "URL": "https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids"
+        }
+    ]
 }

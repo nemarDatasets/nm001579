@@ -3,7 +3,7 @@
 """
 Created on Mon Oct 21 09:37:28 2024
 
-@author: simon.kern
+@author: <PATH_TO_DATA>
 """
 import os
 import mne
@@ -162,7 +162,7 @@ for subj in tqdm(subjects, desc='processing subjects'):
     #                     root=bids_root_path)
 
     # t1w_bids_path = write_anat(
-    #     image='/data/fastreplay/Fast-Replay-MEG-bids/sub-01/anat/sub-02_T1w.nii.gz',  # path to the MRI scan
+    #     image='<PATH_TO_DATA>/sub-01/anat/sub-02_T1w.nii.gz',  # path to the MRI scan
     #     bids_path=t1w_path,
     #     landmarks=None,
     #     deface=False,

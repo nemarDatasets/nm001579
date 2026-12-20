@@ -1,4 +1,4 @@
-﻿name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
 BIO001	MISC	V	0.10000000149011612	125.0	Biological	250.0	good	n/a
 BIO002	MISC	V	0.10000000149011612	125.0	Biological	250.0	good	n/a
 BIO003	MISC	V	0.10000000149011612	125.0	Biological	250.0	good	n/a

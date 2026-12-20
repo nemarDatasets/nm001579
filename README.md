@@ -1,9 +1,34 @@
-﻿
-# FASTIMAGES-MEG-bids
+# FASTIMAGES - benchmark for human replay detection (MEG)
 
-BIDS dataset for the MEG replication of Wittkuhn et al. 2021. The dataset is ~39 GB large.
+This is the raw BIDS MEG dataset for FASTIMAGES, a benchmark for human replay detection. The dataset is approximately 39 GB.
 
-The data is hosted on [GIN (G-Node Infrastructure)](https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids). It includes raw data as well as preprocessed data at `/derivatives`.
+The data is hosted on [GIN (G-Node Infrastructure)](https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids). It includes raw data as well as preprocessed data at `derivatives/`.
+
+## Dataset contents
+
+The repository contains 31 participant directories: `sub-01` through `sub-30` and `sub-emptyroom`. The 30 numbered participants have no sessions. The empty-room participant has 11 sessions (`ses-20240201` through `ses-20240426`).
+
+There are 101 BIDS MEG recordings, each represented by a `*_meg.fif` file and its `*_meg.json` sidecar: 90 participant recordings (three tasks per participant: `task-main`, `task-rest1`, and `task-rest2`) and 11 empty-room `task-noise` recordings. The repository contains 131 files matching `*_meg.fif` because the 30 numbered participant directories also retain one crosstalk calibration FIF each; those 30 files are not recordings and have no recording sidecar. The 101 recording channel tables contain 331 channels for all 90 participant recordings and 319 channels for all 11 empty-room recordings. The recording sidecars report sampling rates of 250 Hz for all 90 participant recordings and 1000 Hz for all 11 empty-room recordings.
+
+The MEG study protocol was approved by Ethics Committee II of the University of Heidelberg (Protocol No. 2023-634), and all participants provided written informed consent prior to participation (Kern et al., 2026, bioRxiv, doi:10.64898/2026.05.26.727586).
+
+## Directory layout
+
+At the repository root:
+
+```text
+LICENSE
+Makefile
+datacite.yml
+requirements.txt
+scans.json
+code/
+derivatives/
+sub-01/ ... sub-30/
+sub-emptyroom/
+```
+
+The `derivatives/` directory contains `sub-01/` through `sub-30/`, `task-main_log.xlsx`, and `dataset_description.json`. It contains processed outputs and is retained as published; it is not part of the raw recording count above.
 
 ### Using GIN (recommended)
 
@@ -32,17 +57,17 @@ datalad get .
 
 To use the data, please refer to the [FASTIMAGES-benchmark](https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark) repository.
 
-Preprocessed data is present under `/derivatives`.
+Preprocessed data is present under `derivatives/`.
 
-In addition to the main task, the dataset contains a pre-task (`task-rest1`, 5-7 min) and a post-task (`task-rest2`, 5-6.5 min) resting-state recording of each participant, both as raw data (250 Hz, like the main task) and preprocessed under `/derivatives` (100 Hz). For sub-03, sub-09 and sub-13, the post-task recording was started after the resting-state start trigger, so only the stop trigger is present.
+In addition to the main task, the dataset contains a pre-task (`task-rest1`, 5-7 min) and a post-task (`task-rest2`, 5-6.5 min) resting-state recording of each participant, both as raw data (250 Hz, like the main task) and preprocessed under `derivatives/` (100 Hz). For sub-03, sub-09 and sub-13, the post-task recording was started after the resting-state start trigger, so only the stop trigger is present.
 
 ## Preprocessing
 
-The preprocessed `.fif` files in `/derivatives` were produced with [`mne-bids-pipeline`](https://mne.tools/mne-bids-pipeline/) using the config in `code/preprocessing_pipeline_conf.py`. You only need to run this yourself if you want to regenerate the derivatives and the steps in between or want to change parameters — the published dataset already contains them. The resting-state derivatives (`task-rest1`, `task-rest2`) were produced in the same pipeline run as the main task (shared ICA, common head position).
+The preprocessed `.fif` files in `derivatives/` were produced with [`mne-bids-pipeline`](https://mne.tools/mne-bids-pipeline/) using the config in `code/preprocessing_pipeline_conf.py`. You only need to run this yourself if you want to regenerate the derivatives and the steps in between or want to change parameters — the published dataset already contains them. The resting-state derivatives (`task-rest1`, `task-rest2`) were produced in the same pipeline run as the main task (shared ICA, common head position).
 
 ```bash
 make install-preprocessing   # creates .venv and installs mne_bids_pipeline==1.10.0
-make init                    # initialise the /derivatives tree for all three tasks
+make init                    # initialise the derivatives/ tree for all three tasks
 make preprocessing           # run the full pipeline (main task) — several hours
 ```
 

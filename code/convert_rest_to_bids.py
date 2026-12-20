@@ -9,7 +9,7 @@ usage: python convert_rest_to_bids.py [subject ids, e.g. 01 02]
 
 the BIDS root can be overwritten with the environment variable BIDS_ROOT
 
-@author: simon.kern
+@author: <PATH_TO_DATA>
 """
 import os
 import sys

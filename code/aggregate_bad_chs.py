@@ -3,12 +3,12 @@
 """
 Created on Fri Jan  9 09:38:42 2026
 
-@author: simon.kern
+@author: <PATH_TO_DATA>
 """
 
 import pandas as pd
 import misc
-raw_meg_files_folder = '/zi/flstorage/group_klips/data/data/Simon/highspeed/highspeed-MEG-raw/data-MEG/'
+raw_meg_files_folder = '<PATH_TO_DATA>/data-MEG/'
 
 
 files = misc.list_files(raw_meg_files_folder, patterns='bad_chs.csv',recursive=True)
