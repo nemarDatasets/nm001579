@@ -10,6 +10,8 @@ The repository contains 31 participant directories: `sub-01` through `sub-30` an
 
 There are 101 BIDS MEG recordings, each represented by a `*_meg.fif` file and its `*_meg.json` sidecar: 90 participant recordings (three tasks per participant: `task-main`, `task-rest1`, and `task-rest2`) and 11 empty-room `task-noise` recordings. The repository contains 131 files matching `*_meg.fif` because the 30 numbered participant directories also retain one crosstalk calibration FIF each; those 30 files are not recordings and have no recording sidecar. The 101 recording channel tables contain 331 channels for all 90 participant recordings and 319 channels for all 11 empty-room recordings. The recording sidecars report sampling rates of 250 Hz for all 90 participant recordings and 1000 Hz for all 11 empty-room recordings.
 
+Acquisition timestamps (`acq_time`) in `*_scans.tsv` are set to `n/a` for de-identification.
+
 The MEG study protocol was approved by Ethics Committee II of the University of Heidelberg (Protocol No. 2023-634), and all participants provided written informed consent prior to participation (Kern et al., 2026, bioRxiv, doi:10.64898/2026.05.26.727586).
 
 ## Directory layout
