@@ -2,9 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
-  "description": "FASTIMAGES is a benchmark MEG dataset for validating human replay detection methods. It contains raw BIDS-formatted recordings from 30 participants, covering a main task and pre- and post-task resting-state sessions, plus 11 empty-room noise recordings. Preprocessed derivatives produced with mne-bids-pipeline are included. The dataset is a companion to a 3T fMRI dataset collected for the same benchmark.",
-  "methods_description": "MEG data were recorded at 250 Hz with 331 channels per participant recording (main task, rest1, rest2), and empty-room recordings at 1000 Hz. Raw data were processed with MaxFilter (via MNE), and derivatives were generated with mne-bids-pipeline, including ICA and downsampling to 100 Hz. Anatomical MRI images were defaced and are not shared publicly.",
+  "description": "FASTIMAGES is a raw BIDS-formatted magnetoencephalography (MEG) benchmark dataset for validating replay detection methods in humans. It includes recordings from 30 participants performing a main task plus pre- and post-task resting-state sessions, together with empty-room noise recordings. Preprocessed derivatives produced with mne-bids-pipeline are also provided.",
+  "methods_description": "MEG was recorded at 250 Hz (331 channels) for 30 participants across three tasks (main task, rest1, rest2). Empty-room recordings were acquired at 1000 Hz. Raw data were maxfiltered with MNE, converted to BIDS, and preprocessed with mne-bids-pipeline (derivatives at 100 Hz). Anatomical MRI was defaced and is not shared.",
   "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Simon Kern": {
       "orcid": "0000-0002-9050-9040",
@@ -50,9 +51,6 @@
     },
     {
       "term": "benchmark"
-    },
-    {
-      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -113,10 +111,11 @@
     },
     {
       "funder_name": "European Research Council",
-      "award_number": "ERC-2019-StG REPLAY-852669",
-      "award_title": "ERC Starting Grant"
+      "award_number": "852669",
+      "award_title": "ERC-2019-StG REPLAY"
     }
   ],
+  "resource_type_general": "Dataset",
   "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
@@ -139,7 +138,5 @@
     ".xlsx",
     ".yml"
   ],
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "source_hash": "123cc1491c3dce02b0b5d5b525e4a014f577ab744c53faed769503e17996ae49"
+  "source_hash": "fbff0a6f016a5e82720264312dd30d52524917a06009341fa2f9a81fefee4c33"
 }
