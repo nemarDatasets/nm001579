@@ -10,10 +10,11 @@ Article: Kern et al. (2026), bioRxiv, https://doi.org/10.64898/2026.05.26.727586
 
 ## Contents
 
+- 31 `sub-*` directories: `sub-01` to `sub-30` and `sub-emptyroom`
 - `sub-01` to `sub-30`: three recordings each (`task-main`, `task-rest1` before the task, `task-rest2` after it), with behavioural data for the main task
 - `sub-emptyroom`: 11 empty-room `task-noise` sessions
-- 101 MEG recordings with a sidecar in total. Each participant folder also holds a crosstalk calibration FIF and a fine-calibration file, which are not recordings
-- `derivatives/sub-*`: outputs of mne-bids-pipeline (cleaned recordings at 100 Hz); `derivatives/task-main_log.xlsx` is the upstream processing log
+- 161 files with the `meg` suffix: 101 recordings, 30 crosstalk calibration FIF files and 30 fine-calibration files (the last 60 are not recordings)
+- `derivatives/sub-01` to `derivatives/sub-30`: outputs of mne-bids-pipeline (cleaned recordings at 100 Hz); `derivatives/task-main_log.xlsx` is the upstream processing log
 - `code/`: the authors' conversion and preprocessing scripts. They expect the authors' unreleased source files and local settings
 
 Anatomical MRI is not included.
@@ -21,7 +22,7 @@ Anatomical MRI is not included.
 ## Recording and processing
 
 - System: MEGIN (Elekta) TRIUX, 306 sensors; power line 50 Hz
-- Participant recordings: temporal signal-space separation with movement compensation, then resampled to 250 Hz (channel tables list 331 channels)
+- Participant recordings: temporal signal-space separation with movement compensation, then resampled to 250 Hz (channel tables list 331 channels, of which 307 are the MEG and trigger channels)
 - Empty-room recordings: 1000 Hz, 319 channels
 - `acq_time` is set to `n/a` for de-identification
 - For sub-03, sub-09 and sub-13 the post-task rest recording started after the start trigger, so only the stop trigger is present

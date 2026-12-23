@@ -8,7 +8,7 @@
 	- Removed upstream DatasetDOI from dataset_description.json (retained in SourceDatasets), pinned SourceDatasets[0].Version to 1, and removed the template 0.0.1 TODO block from CHANGES.
 
 1.1.1	2026-12-20
-	- Added Gate v3.0 dataset metadata: raw DatasetType, version 1.1.1, ethics approval and informed consent, and SourceDatasets provenance.
+	- Added dataset metadata: raw DatasetType, version 1.1.1, ethics approval and informed consent, and SourceDatasets provenance.
 	- Replaced LICENSE with the official NEMAR CC-BY-4.0 license text and removed UTF-8 BOMs from text metadata files.
 	- Sanitized code path and username references with portable placeholders without removing code or recordings.
 	- Corrected README title, repository layout, derivative-path references, ethics statement, and verified participant/session, recording, channel, and sampling-rate counts.
