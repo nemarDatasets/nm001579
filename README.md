@@ -29,7 +29,7 @@ Anatomical MRI is not included.
 
 ## Participants
 
-The article reports 9 male and 21 female MEG participants, age 24.2 years on average (SD 2.9, range 20-35). The source `participants.tsv` lists all 30 as male, so `sex` is set to `n/a` here. The `age` column is kept as released; its mean (23.7) does not match the article and it should be used with caution. Body weight and height are not provided.
+All participants are healthy volunteers. The source `participants.tsv` gives a `sex` value that contradicts the article, so `sex` is set to `n/a` here. The article reports a mean age of 24.2 years (SD 2.9, range 20-35) for the MEG participants; the released `age` column does not reproduce that mean and should be used with caution. Body weight and height are not provided.
 
 ## Ethics
 
