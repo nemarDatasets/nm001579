@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
-  "description": "FASTIMAGES is a raw BIDS-formatted magnetoencephalography (MEG) benchmark dataset for validating replay detection methods in humans. It includes recordings from 30 participants performing a main task plus pre- and post-task resting-state sessions, together with empty-room noise recordings. Preprocessed derivatives produced with mne-bids-pipeline are also provided.",
-  "methods_description": "MEG was recorded at 250 Hz (331 channels) for 30 participants across three tasks (main task, rest1, rest2). Empty-room recordings were acquired at 1000 Hz. Raw data were maxfiltered with MNE, converted to BIDS, and preprocessed with mne-bids-pipeline (derivatives at 100 Hz). Anatomical MRI was defaced and is not shared.",
+  "description": "FASTIMAGES is a BIDS-formatted derivative magnetoencephalography (MEG) benchmark dataset for validating replay detection methods in humans. It includes recordings from 30 participants performing a main task plus pre- and post-task resting-state sessions, together with empty-room noise recordings. Preprocessed derivatives produced with mne-bids-pipeline are also provided.",
+  "methods_description": "MEG was recorded with a 306-sensor MEGIN TRIUX system. Participant recordings were Maxwell-filtered with movement compensation and resampled to 250 Hz before release; empty-room recordings are at 1000 Hz. Preprocessed derivatives from mne-bids-pipeline are at 100 Hz. Anatomical MRI is not shared.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Simon Kern": {
       "orcid": "0000-0002-9050-9040",

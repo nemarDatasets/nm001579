@@ -7,7 +7,7 @@
         "Units": "years"
     },
     "sex": {
-        "Description": "Biological sex of the participant",
+        "Description": "Biological sex. Set to n/a: the source file lists all 30 participants as male, which contradicts the article (9 male, 21 female)",
         "Levels": {
             "F": "female",
             "M": "male"
@@ -30,6 +30,9 @@
         "Units": "m"
     },
     "group": {
-        "Description": "(TODO: adjust - by default everyone is in control group)"
+        "Description": "Study group; all participants are healthy volunteers",
+        "Levels": {
+            "control": "healthy participant"
+        }
     }
 }

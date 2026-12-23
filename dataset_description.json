@@ -1,38 +1,48 @@
 {
-  "Name": "FASTIMAGES - benchmark for human replay detection (MEG)",
-  "BIDSVersion": "1.8.0",
-  "DatasetType": "raw",
-  "Version": "1.1.2",
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Simon Kern",
-    "Lennart Wittkuhn",
-    "Elena Buss",
-    "Nicolas W. Schuck",
-    "Gordon B. Feld"
-  ],
-  "Acknowledgements": "This work was supported by an Emmy-Noether Grant (404679789) and an ERC consolidator grant (101170886) to GBF, a German Academic Scholarship Foundation stipend to SK, an Independent Max Planck Research Group grant awarded to NWS by the Max Planck Society (M.TN.A.BILD0004) and a Starting Grant awarded to NWS by the European Union (ERC-2019-StG REPLAY-852669).",
-  "HowToAcknowledge": "Please cite: Kern S, Wittkuhn L, Buss E, Schuck NW, Feld GB (2026). FASTIMAGES: Validating replay detection methods in human neuroimaging using a combined MEG and fMRI dataset. bioRxiv. https://doi.org/10.64898/2026.05.26.727586",
-  "Funding": [
-    "DFG, Emmy-Noether Grant 404679789",
-    "European Union, ERC Consolidator Grant 101170886",
-    "German Academic Scholarship Foundation",
-    "Max Planck Society, Independent Max Planck Research Group Grant M.TN.A.BILD0004",
-    "European Union, ERC Starting Grant ERC-2019-StG REPLAY-852669"
-  ],
-  "EthicsApprovals": [
-    "The MEG study protocol was approved by Ethics Committee II of the University of Heidelberg (Protocol No. 2023-634), and all participants provided written informed consent prior to participation (Kern et al., 2026, bioRxiv, doi:10.64898/2026.05.26.727586)."
-  ],
-  "ReferencesAndLinks": [
-    "Kern S, Wittkuhn L, Buss E, Schuck NW, Feld GB (2026). FASTIMAGES: Validating replay detection methods in human neuroimaging using a combined MEG and fMRI dataset. bioRxiv. https://doi.org/10.64898/2026.05.26.727586",
-    "https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark",
-    "Wittkuhn L, Kern S, Schuck NW (2026). FASTIMAGES - benchmark for human replay detection (3T). G-Node. https://doi.org/10.12751/g-node.2ycp4w"
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.12751/g-node.v7piyw",
-      "URL": "https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids",
-      "Version": "1"
-    }
-  ]
+    "Name": "FASTIMAGES - benchmark for human replay detection (MEG)",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "derivative",
+    "Version": "1.1.3",
+    "License": "CC-BY-4.0",
+    "Authors": [
+        "Simon Kern",
+        "Lennart Wittkuhn",
+        "Elena Buss",
+        "Nicolas W. Schuck",
+        "Gordon B. Feld"
+    ],
+    "Acknowledgements": "This work was supported by an Emmy-Noether Grant (404679789) and an ERC consolidator grant (101170886) to GBF, a German Academic Scholarship Foundation stipend to SK, an Independent Max Planck Research Group grant awarded to NWS by the Max Planck Society (M.TN.A.BILD0004) and a Starting Grant awarded to NWS by the European Union (ERC-2019-StG REPLAY-852669).",
+    "HowToAcknowledge": "Please cite: Kern S, Wittkuhn L, Buss E, Schuck NW, Feld GB (2026). FASTIMAGES: Validating replay detection methods in human neuroimaging using a combined MEG and fMRI dataset. bioRxiv. https://doi.org/10.64898/2026.05.26.727586",
+    "Funding": [
+        "DFG, Emmy-Noether Grant 404679789",
+        "European Union, ERC Consolidator Grant 101170886",
+        "German Academic Scholarship Foundation",
+        "Max Planck Society, Independent Max Planck Research Group Grant M.TN.A.BILD0004",
+        "European Union, ERC Starting Grant ERC-2019-StG REPLAY-852669"
+    ],
+    "EthicsApprovals": [
+        "All participants provided written informed consent. The ethics commission of the German Psychological Society (DGPs) approved the fMRI study protocol (NS 012018) and the Ethics Committee II of the University of Heidelberg approved the MEG study protocol (2023-634)."
+    ],
+    "ReferencesAndLinks": [
+        "Kern S, Wittkuhn L, Buss E, Schuck NW, Feld GB (2026). FASTIMAGES: Validating replay detection methods in human neuroimaging using a combined MEG and fMRI dataset. bioRxiv. https://doi.org/10.64898/2026.05.26.727586",
+        "https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark",
+        "Wittkuhn L, Kern S, Schuck NW (2026). FASTIMAGES - benchmark for human replay detection (3T). G-Node. https://doi.org/10.12751/g-node.2ycp4w"
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.12751/g-node.v7piyw",
+            "URL": "https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids",
+            "Version": "1"
+        }
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "MNE-Python Maxwell filtering",
+            "Description": "Temporal signal-space separation with movement compensation (code/run_maxfilter.py) applied before release."
+        },
+        {
+            "Name": "BIDS conversion (code/convert_to_bids.py, code/convert_rest_to_bids.py)",
+            "Description": "Participant recordings resampled to 250 Hz."
+        }
+    ]
 }
