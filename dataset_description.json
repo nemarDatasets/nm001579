@@ -2,7 +2,7 @@
     "Name": "FASTIMAGES - benchmark for human replay detection (MEG)",
     "BIDSVersion": "1.8.0",
     "DatasetType": "derivative",
-    "Version": "1.1.3",
+    "Version": "1.1.4",
     "License": "CC-BY-4.0",
     "Authors": [
         "Simon Kern",
@@ -30,9 +30,9 @@
     ],
     "SourceDatasets": [
         {
-            "DOI": "10.12751/g-node.v7piyw",
+            "DOI": "10.12751/g-node.glw982",
             "URL": "https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids",
-            "Version": "1"
+            "Version": "2.0"
         }
     ],
     "GeneratedBy": [

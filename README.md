@@ -4,7 +4,7 @@ MEG recordings from 30 healthy participants viewing fast visual sequences, plus 
 
 ## Source
 
-Kern, S., Wittkuhn, L., Buss, E., Schuck, N. W., & Feld, G. B. FASTIMAGES MEG BIDS repository, G-Node GIN, version 1. https://doi.org/10.12751/g-node.v7piyw, https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids (CC-BY-4.0).
+Kern, S., Wittkuhn, L., Buss, E., Schuck, N. W., & Feld, G. B. FASTIMAGES MEG BIDS repository, G-Node GIN, version 2.0. https://doi.org/10.12751/g-node.glw982, https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids (CC-BY-4.0).
 
 Article: Kern et al. (2026), bioRxiv, https://doi.org/10.64898/2026.05.26.727586. Analysis code: https://github.com/CIMH-Clinical-Psychology/FASTIMAGES-benchmark
 
@@ -14,7 +14,7 @@ Article: Kern et al. (2026), bioRxiv, https://doi.org/10.64898/2026.05.26.727586
 - `sub-01` to `sub-30`: three recordings each (`task-main`, `task-rest1` before the task, `task-rest2` after it), with behavioural data for the main task
 - `sub-emptyroom`: 11 empty-room `task-noise` sessions
 - 161 files with the `meg` suffix: 101 recordings, 30 crosstalk calibration FIF files and 30 fine-calibration files (the last 60 are not recordings)
-- `derivatives/sub-01` to `derivatives/sub-30`: outputs of mne-bids-pipeline (cleaned recordings at 100 Hz); `derivatives/task-main_log.xlsx` is the upstream processing log
+- `derivatives/sub-01` to `derivatives/sub-30`: outputs of mne-bids-pipeline (cleaned recordings at 100 Hz). The upstream processing log workbook (`task-main_log.xlsx`) is not included
 - `code/`: the authors' conversion and preprocessing scripts. They expect the authors' unreleased source files and local settings
 
 Anatomical MRI is not included.

@@ -1,3 +1,8 @@
+1.1.4	2026-12-25
+	- Corrected the source to G-Node version 2.0 (10.12751/g-node.glw982), the version that includes the resting-state recordings.
+	- Removed the upstream processing log workbook derivatives/task-main_log.xlsx.
+	- Added source and generator fields to derivatives/dataset_description.json.
+
 1.1.3	2026-12-23
 	- Marked the dataset as a derivative (Maxwell filtering and resampling before release).
 	- Set sex to n/a because the source values contradict the article; noted the age discrepancy.
