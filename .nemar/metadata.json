@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
-  "description": "MEG recordings from 30 healthy participants viewing fast visual sequences, with resting-state recordings before and after the task and empty-room noise recordings. Recordings were acquired on a MEGIN TRIUX system, Maxwell-filtered with temporal signal-space separation and movement compensation, and resampled to 250 Hz. The dataset serves as a benchmark for validating replay detection methods in human neuroimaging and complements a companion 3T fMRI dataset.",
-  "methods_description": "MEG was recorded on a MEGIN (Elekta) TRIUX system with 306 sensors and 50 Hz power line frequency. Participant recordings were processed with temporal signal-space separation including movement compensation and resampled to 250 Hz. Empty-room recordings were acquired at 1000 Hz. Cleaned 100 Hz derivatives were produced with mne-bids-pipeline.",
+  "description": "A derivative MEG dataset from 30 healthy participants who viewed fast visual image sequences, intended as a benchmark for validating human neural replay detection methods. It includes main-task recordings, pre- and post-task resting-state recordings, and empty-room noise recordings. Participant data were Maxwell-filtered with temporal signal-space separation and resampled to 250 Hz, and cleaned 100 Hz derivatives from mne-bids-pipeline are also provided.",
+  "methods_description": "Data were recorded on a MEGIN (Elekta) TRIUX system with 306 sensors. Participant recordings were processed with temporal signal-space separation including movement compensation, then resampled to 250 Hz. Empty-room recordings were acquired at 1000 Hz. Derivatives were generated with mne-bids-pipeline, with cleaned data at 100 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,18 +39,18 @@
       "term": "MEG"
     },
     {
-      "term": "replay detection"
-    },
-    {
-      "term": "fast visual sequences"
-    },
-    {
-      "term": "resting state"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "replay detection"
+    },
+    {
+      "term": "visual sequences"
+    },
+    {
+      "term": "resting state"
     },
     {
       "term": "benchmark"
@@ -130,5 +130,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a17f1554448b3de0f265c6c0e1b6931e1e74b19f51cbfc1ba7a3b6c8013897c3"
+  "source_hash": "5955d48365ed1aa0cadc3ed208c3b5bf6399f73fe28669606cf8c9b3d42e3d2a"
 }
