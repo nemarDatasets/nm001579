@@ -33,7 +33,7 @@ All participants are healthy volunteers. The source `participants.tsv` gives a `
 
 ## De-identification
 
-In every FIF file, the subject name, subject ID, subject comment and operator name are blanked, the birth date is set to 2000-01-01, the subject sex field is set to unknown, and measurement dates are removed (files carrying annotations use a 1970-01-01 placeholder origin). Sample data are unchanged. The empty-room session labels (`ses-YYYYMMDD`, BIDS convention) still carry the date of each empty-room recording. `sub-emptyroom` is the BIDS name for noise recordings, not a participant.
+In every FIF file, the subject name, subject ID, subject comment and operator name are blanked, the birth date is replaced by a fixed placeholder, the subject sex field is set to unknown, and measurement dates are removed (files carrying annotations use a 1970-01-01 placeholder origin). Sample data are unchanged. The empty-room session labels (`ses-YYYYMMDD`, BIDS convention) still carry the date of each empty-room recording. `sub-emptyroom` is the BIDS name for noise recordings, not a participant.
 
 ## Ethics
 
