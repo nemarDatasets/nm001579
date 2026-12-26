@@ -40,3 +40,7 @@ Quoted verbatim from the article:
 ## Licence
 
 CC-BY-4.0; see `LICENSE`.
+
+## License
+
+Upstream GIN license file: https://gin.g-node.org/skjerns/FASTIMAGES-MEG-bids/raw/master/LICENSE
