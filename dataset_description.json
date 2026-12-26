@@ -2,7 +2,7 @@
     "Name": "FASTIMAGES - benchmark for human replay detection (MEG)",
     "BIDSVersion": "1.8.0",
     "DatasetType": "derivative",
-    "Version": "1.1.4",
+    "Version": "1.1.5",
     "License": "CC-BY-4.0",
     "Authors": [
         "Simon Kern",

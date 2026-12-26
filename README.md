@@ -31,6 +31,10 @@ Anatomical MRI is not included.
 
 All participants are healthy volunteers. The source `participants.tsv` gives a `sex` value that contradicts the article, so `sex` is set to `n/a` here. The article reports a mean age of 24.2 years (SD 2.9, range 20-35) for the MEG participants; the released `age` column does not reproduce that mean and should be used with caution. Body weight and height are not provided.
 
+## De-identification
+
+In every FIF file, the subject name, subject ID, subject comment and operator name are blanked, the birth date is set to 2000-01-01, the subject sex field is set to unknown, and measurement dates are removed (files carrying annotations use a 1970-01-01 placeholder origin). Sample data are unchanged. The empty-room session labels (`ses-YYYYMMDD`, BIDS convention) still carry the date of each empty-room recording. `sub-emptyroom` is the BIDS name for noise recordings, not a participant.
+
 ## Ethics
 
 Quoted verbatim from the article:

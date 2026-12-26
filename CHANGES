@@ -1,3 +1,7 @@
+1.1.5	2026-12-26
+	- Removed subject names, IDs, birth dates, sex, operator names and measurement dates from the FIF headers; sample data unchanged.
+	- Regenerated derivatives/neuralreport.
+
 1.1.4	2026-12-25
 	- Corrected the source to G-Node version 2.0 (10.12751/g-node.glw982), the version that includes the resting-state recordings.
 	- Removed the upstream processing log workbook derivatives/task-main_log.xlsx.
