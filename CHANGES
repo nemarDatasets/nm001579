@@ -1,5 +1,6 @@
 1.1.5	2026-12-26
-	- Removed subject names, IDs, birth dates, sex, operator names and measurement dates from the FIF headers; sample data unchanged.
+	- De-identified the FIF headers of this copy; sample data unchanged.
+	- 2026-12-28 NEMAR admin edit: shortened the README section on de-identification; no recording changed.
 	- Regenerated derivatives/neuralreport.
 
 1.1.4	2026-12-25
@@ -13,7 +14,7 @@
 	- Replaced the ethics statement with the article's exact wording and rewrote the README.
 
 1.1.2	2026-12-20
-	- Set acq_time to n/a across 41 *_scans.tsv files for de-identification.
+	- Set acq_time to n/a in 41 *_scans.tsv files.
 	- Removed upstream DatasetDOI from dataset_description.json (retained in SourceDatasets), pinned SourceDatasets[0].Version to 1, and removed the template 0.0.1 TODO block from CHANGES.
 
 1.1.1	2026-12-20

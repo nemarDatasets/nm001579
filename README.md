@@ -24,7 +24,7 @@ Anatomical MRI is not included.
 - System: MEGIN (Elekta) TRIUX, 306 sensors; power line 50 Hz
 - Participant recordings: temporal signal-space separation with movement compensation, then resampled to 250 Hz (channel tables list 331 channels, of which 307 are the MEG and trigger channels)
 - Empty-room recordings: 1000 Hz, 319 channels
-- `acq_time` is set to `n/a` for de-identification
+- `acq_time` is `n/a`
 - For sub-03, sub-09 and sub-13 the post-task rest recording started after the start trigger, so only the stop trigger is present
 
 ## Participants
@@ -33,7 +33,7 @@ All participants are healthy volunteers. The source `participants.tsv` gives a `
 
 ## De-identification
 
-In every FIF file, the subject name, subject ID, subject comment and operator name are blanked, the birth date is replaced by a fixed placeholder, the subject sex field is set to unknown, and measurement dates are removed (files carrying annotations use a 1970-01-01 placeholder origin). Sample data are unchanged. The empty-room session labels (`ses-YYYYMMDD`, BIDS convention) still carry the date of each empty-room recording. `sub-emptyroom` is the BIDS name for noise recordings, not a participant.
+Personal details and measurement dates in the FIF headers of this copy are blank or fixed placeholders; do not use them (files carrying annotations use a 1970-01-01 origin). Sample data are unchanged. The empty-room session labels (`ses-YYYYMMDD`, BIDS convention) still carry the date of each empty-room recording. `sub-emptyroom` is the BIDS name for noise recordings, not a participant.
 
 ## Ethics
 
