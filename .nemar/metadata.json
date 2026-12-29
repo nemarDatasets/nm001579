@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FASTIMAGES - benchmark for human replay detection (MEG)",
-  "description": "MEG recordings from 30 healthy participants viewing fast visual image sequences, together with resting-state and empty-room recordings, released as a benchmark for validating human replay detection methods. This derivative dataset contains Maxwell-filtered (temporal signal-space separation with movement compensation) data resampled to 250 Hz, plus mne-bids-pipeline outputs. It accompanies a companion 3T fMRI dataset and an article validating replay detection methods.",
-  "methods_description": "Data were recorded on a MEGIN (Elekta) TRIUX system with 306 sensors. Participants completed a main task with fast visual sequences and resting-state recordings before and after it. Participant recordings were processed with temporal signal-space separation with movement compensation and resampled to 250 Hz. Empty-room noise recordings were acquired at 1000 Hz. Cleaned derivatives at 100 Hz were produced with mne-bids-pipeline.",
+  "description": "MEG recordings from 30 healthy participants viewing fast visual sequences, released as a benchmark for validating replay detection methods in human neuroimaging. The dataset also includes resting-state recordings before and after the task and empty-room noise recordings. Participant recordings were Maxwell-filtered with temporal signal-space separation and resampled to 250 Hz, and cleaned derivatives are provided.",
+  "methods_description": "Data were recorded on a MEGIN (Elekta) TRIUX system with 306 sensors. Each participant completed a main task and rest recordings before and after it. Participant recordings were processed with temporal signal-space separation with movement compensation and resampled to 250 Hz. Empty-room recordings were acquired at 1000 Hz. Derivatives were produced with mne-bids-pipeline and cleaned to 100 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -131,5 +131,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "762c1473c8279673adb8e663728eca71fd0ef98b090aa3f2e73d8933c539d7cc"
+  "source_hash": "c9c8b06973fdff3c8ba08e939365cbe1986db8b788ee9c88610bb4b12d248c99"
 }
