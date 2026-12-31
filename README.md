@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001579-blue)](https://doi.org/10.82901/nemar.nm001579)
+
 # FASTIMAGES - benchmark for human replay detection (MEG)
 
 MEG recordings from 30 healthy participants viewing fast visual sequences, plus resting-state and empty-room recordings. The participant recordings were Maxwell-filtered and resampled before release, so this is a **derivative** dataset, not unprocessed acquisition data.
